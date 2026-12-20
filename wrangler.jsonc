@@ -1,0 +1,13 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	// Little Lemon on Cloudflare: the Create React App build served as static assets.
+	"name": "little-lemon",
+	"compatibility_date": "2026-12-20",
+	"workers_dev": true,
+	"preview_urls": false,
+	"assets": {
+		"directory": "./build",
+		// client-side routes (/reservations, /booking-confirmed) answer with index.html
+		"not_found_handling": "single-page-application"
+	}
+}
