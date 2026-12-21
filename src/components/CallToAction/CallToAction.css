@@ -114,6 +114,30 @@
   padding: 0;
 }
 
+/* ===== TABLET AND DESKTOP ===== */
+/* First screen: header, green block, and a light strip under it as tall as the header */
+@media (min-width: 601px) {
+  .hero {
+    --bar: 92px;
+    --green: calc(100svh - 2 * var(--bar));
+  }
+
+  .hero .container {
+    min-height: max(420px, var(--green));
+    box-sizing: border-box;
+  }
+
+  .hero-image img {
+    height: clamp(420px, var(--green) - 4rem, 760px);
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+  .hero {
+    --bar: 84px;
+  }
+}
+
 /* ===== RESPONSIVE — MOBILE ===== */
 @media (max-width: 600px) {
 
